@@ -6,7 +6,7 @@
 
 **We do not use this Repository for ISO Releases anymore up from the Release of Galileo ISO,  please use one of the mirror links from the official Downloadpage:**
 
-[EndeavourOS download page](https://endeavouros.com/latest-release)
+Official [EndeavourOS download page](https://endeavouros.com/download/)
 
 [Release archive](https://github.com/endeavouros-team/ISO/releases/tag/1-EndeavourOS-ISO-releases-archive) // not used anymore up from Galileo ISO Relase
 
